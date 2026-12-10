@@ -10,6 +10,13 @@
     <atom:link href="https://kachibutsu.github.io/radio-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+      <title>20261210_GURUGURU</title>
+      <enclosure url="https://kachibutsu.github.io/radio-podcast/episodes/20261210_GURUGURU.aac" length="45367415" type="audio/mp4"/>
+      <guid isPermaLink="false">https://kachibutsu.github.io/radio-podcast/episodes/20261210_GURUGURU.aac</guid>
+      <pubDate>Thu, 10 Dec 2026 15:01:38 -0000</pubDate>
+      <itunes:duration>7360</itunes:duration>
+    </item>
+    <item>
       <title>20261209_GURUGURU</title>
       <enclosure url="https://kachibutsu.github.io/radio-podcast/episodes/20261209_GURUGURU.aac" length="45367490" type="audio/mp4"/>
       <guid isPermaLink="false">https://kachibutsu.github.io/radio-podcast/episodes/20261209_GURUGURU.aac</guid>
@@ -73,24 +80,10 @@
       <itunes:duration>7360</itunes:duration>
     </item>
     <item>
-      <title>20261122_めるる</title>
-      <enclosure url="https://kachibutsu.github.io/radio-podcast/episodes/20261122_めるる.aac" length="12389897" type="audio/mp4"/>
-      <guid isPermaLink="false">https://kachibutsu.github.io/radio-podcast/episodes/20261122_めるる.aac</guid>
-      <pubDate>Sun, 22 Nov 2026 04:33:21 -0000</pubDate>
-      <itunes:duration>7360</itunes:duration>
-    </item>
-    <item>
       <title>20261121_ジャンク</title>
       <enclosure url="https://kachibutsu.github.io/radio-podcast/episodes/20261121_ジャンク.aac" length="44566342" type="audio/mp4"/>
       <guid isPermaLink="false">https://kachibutsu.github.io/radio-podcast/episodes/20261121_ジャンク.aac</guid>
       <pubDate>Fri, 20 Nov 2026 17:59:21 -0000</pubDate>
-      <itunes:duration>7360</itunes:duration>
-    </item>
-    <item>
-      <title>20261121_あったかタイム</title>
-      <enclosure url="https://kachibutsu.github.io/radio-podcast/episodes/20261121_あったかタイム.aac" length="11280273" type="audio/mp4"/>
-      <guid isPermaLink="false">https://kachibutsu.github.io/radio-podcast/episodes/20261121_あったかタイム.aac</guid>
-      <pubDate>Sun, 22 Nov 2026 02:55:16 -0000</pubDate>
       <itunes:duration>7360</itunes:duration>
     </item>
     <item>
